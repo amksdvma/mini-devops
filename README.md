@@ -1,2 +1,1 @@
 # mini-devops
-# mini-devops
